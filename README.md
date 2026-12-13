@@ -1,15 +1,15 @@
 # Panther Agent
 
-> Autonomous, lightweight local desktop AI agent engineered for low-resource execution (targeting 4–6 GB RAM PCs) with controlled action boundaries, deterministic verification, selective offline voice, and purposeful state integration.
+> Autonomous, lightweight local desktop AI agent for low-resource execution (targeting 4-6 GB RAM PCs) with controlled action boundaries, deterministic verification, selective offline voice, and state integration.
 
 ---
 
 ## Verified Status & Checkpoints
 
-- **Stage 1 — Foundation**: Complete. Modular project scaffold, Vite/React 19 frontend, SQLite WAL persistence layer, Tauri desktop shell.
-- **Stage 2 — Real Agent Runtime & Action Loop**: Complete. Sandboxed action executor, OCR node observation, state diff engine, deterministic verification, bounded recovery.
-- **Stage 3 — Device Discovery & First-Run Setup**: Complete. Hardware classification (Tiers 1–3), catalog model installation, SHA-256 verification, benchmark test, checkpoint persistence.
-- **Stage 4 — Feature Completion, Real Local AI, Voice, Audio & Product Workflow**: **Complete**.
+- **Stage 1 - Foundation**: Complete. Modular project scaffold, Vite/React 19 frontend, SQLite WAL persistence layer, Tauri desktop shell.
+- **Stage 2 - Real Agent Runtime & Action Loop**: Complete. Sandboxed action executor, OCR node observation, state diff engine, deterministic verification, bounded recovery.
+- **Stage 3 - Device Discovery & First-Run Setup**: Complete. Hardware classification (Tiers 1-3), catalog model installation, SHA-256 verification, benchmark test, checkpoint persistence.
+- **Stage 4 - Feature Completion, Real Local AI, Voice, Audio & Product Workflow**: **Complete**.
   - End-to-end task lifecycle: `START -> OBSERVE -> REASON -> ACT -> POST-ACTION OBSERVE -> VERIFY -> GOAL CHECK -> COMPLETE / RECOVER`.
   - Offline-first local voice synthesis abstraction (`BaseTTSEngine`, `LocalOfflineEngine`, `PiperEngine`) with Panther personality presets.
   - Selective speech policy: only speaks for meaningful task milestones (start, completion, error, clarification) without chatter.
@@ -58,7 +58,7 @@ Panther/
 │   ├── components/             # PantherMascot, FirstRunSetupWizard, Header, Navigation
 │   ├── views/                  # AgentView, TasksView, DevicesView, ModelsView, SettingsView
 │   ├── services/               # api.ts, soundEffects.ts (Web Audio), voiceService.ts (Web Speech)
-│   ├── types/agent.ts          # Comprehensive TypeScript domain types
+│   ├── types/agent.ts          # TypeScript domain types
 │   ├── App.tsx                 # Root layout with first-run wizard interception
 │   └── main.tsx
 ├── package.json
